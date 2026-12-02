@@ -211,6 +211,12 @@ Not just badges: here's how generative AI actually fits into my day-to-day work.
 <a id="featured-projects"></a>
 ## 🚀 Featured Projects
 
+### Recent updates
+
+- **[The Prompt Workshop](https://latelier-des-prompts.vercel.app/)** — Bilingual interactive guide with hands-on examples and reusable instructions for Claude, Codex and GitHub Copilot.
+- **[RiaNews](https://rianews.vercel.app)** — An installable mobile news app with topic-based summaries and a redesigned layout for easier reading.
+- **[Terraform Change Review v0.1.0](https://github.com/riadh-mnasri/terraform-change-review/releases/tag/v0.1.0)** — Terraform plan review in Kotlin/JVM. The same deterministic rules power the CI command-line tool and the read-only MCP server for Claude Code.
+
 ### ♟️ [RiaChess](https://riachess.com) ![Active](https://img.shields.io/badge/🔥-Active-brightgreen?style=flat-square)
 > 100% online chess academy: interactive lessons, daily puzzle, games and tournaments between members, live coaching via premium subscription
 

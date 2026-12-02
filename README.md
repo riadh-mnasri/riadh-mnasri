@@ -211,6 +211,12 @@ Pas juste des badges : voici comment l'IA générative s'intègre concrètement 
 <a id="featured-projects"></a>
 ## 🚀 Featured Projects
 
+### Réalisations récentes
+
+- **[L’Atelier des prompts](https://latelier-des-prompts.vercel.app/)** — Guide interactif bilingue avec cas pratiques et consignes réutilisables pour Claude, Codex et GitHub Copilot.
+- **[RiaNews](https://rianews.vercel.app)** — Application d’actualité installable sur mobile, avec des synthèses par thème et une mise en page récente pensée pour faciliter la lecture.
+- **[Terraform Change Review v0.1.0](https://github.com/riadh-mnasri/terraform-change-review/releases/tag/v0.1.0)** — Revue de plans Terraform en Kotlin/JVM. Les mêmes règles déterministes alimentent la CLI pour la CI et le serveur MCP en lecture seule pour Claude Code.
+
 ### ♟️ [RiaChess](https://riachess.com) ![Active](https://img.shields.io/badge/🔥-Active-brightgreen?style=flat-square)
 > Académie d'échecs 100% en ligne : leçons interactives, puzzle du jour, parties et tournois entre membres, coaching en direct par abonnement premium
 
