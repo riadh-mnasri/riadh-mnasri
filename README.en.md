@@ -213,6 +213,10 @@ Not just badges: here's how generative AI actually fits into my day-to-day work.
 
 ### Recent updates
 
+- **[Claude Cert Studio](https://certclaude.vercel.app)** — Preparation for Claude Developer and Architect tracks with hands-on labs and timed mock exams.
+- **[Atelier CFP](https://atelier-cfp.vercel.app/)** — A workshop for choosing a talk angle, drafting a conference proposal and exporting it as Markdown.
+- **[Stock Market Starter](https://stock-market-starter.vercel.app)** — A French-language introduction to investing with ETF exercises, simulated orders and a guided case study.
+- **[English on Air](https://englishonair.vercel.app)** — A2 to B2 audio dialogues with synchronized transcripts, French translations and quizzes with answers.
 - **[The Prompt Workshop](https://latelier-des-prompts.vercel.app/)** — Bilingual interactive guide with hands-on examples and reusable instructions for Claude, Codex and GitHub Copilot.
 - **[RiaNews](https://rianews.vercel.app)** — An installable mobile news app with topic-based summaries and a redesigned layout for easier reading.
 - **[Terraform Change Review v0.1.0](https://github.com/riadh-mnasri/terraform-change-review/releases/tag/v0.1.0)** — Terraform plan review in Kotlin/JVM. The same deterministic rules power the CI command-line tool and the read-only MCP server for Claude Code.
