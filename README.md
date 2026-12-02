@@ -213,6 +213,10 @@ Pas juste des badges : voici comment l'IA générative s'intègre concrètement 
 
 ### Réalisations récentes
 
+- **[Claude Cert Studio](https://certclaude.vercel.app)** — Préparation aux parcours Developer et Architect de Claude avec des ateliers et des examens blancs chronométrés.
+- **[Atelier CFP](https://atelier-cfp.vercel.app/)** — Atelier pour choisir un angle de conférence, rédiger une proposition et exporter son dossier en Markdown.
+- **[Stock Market Starter](https://stock-market-starter.vercel.app)** — Parcours d’initiation à la Bourse avec exercices sur les ETF, simulation d’ordres et cas pratique guidé.
+- **[English on Air](https://englishonair.vercel.app)** — Dialogues audio du niveau A2 au B2, avec transcriptions synchronisées, traduction française et quiz corrigés.
 - **[L’Atelier des prompts](https://latelier-des-prompts.vercel.app/)** — Guide interactif bilingue avec cas pratiques et consignes réutilisables pour Claude, Codex et GitHub Copilot.
 - **[RiaNews](https://rianews.vercel.app)** — Application d’actualité installable sur mobile, avec des synthèses par thème et une mise en page récente pensée pour faciliter la lecture.
 - **[Terraform Change Review v0.1.0](https://github.com/riadh-mnasri/terraform-change-review/releases/tag/v0.1.0)** — Revue de plans Terraform en Kotlin/JVM. Les mêmes règles déterministes alimentent la CLI pour la CI et le serveur MCP en lecture seule pour Claude Code.
