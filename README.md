@@ -213,6 +213,9 @@ Pas juste des badges : voici comment l'IA générative s'intègre concrètement 
 
 ### Réalisations récentes
 
+- **[Agent Studio](https://github.com/riadh-mnasri/agent-studio)** — Console web locale pour lancer et suivre les sessions Codex et Claude Code, avec historique des tâches et sauvegarde du contexte de projet.
+- **[Formation pratique Claude Code](https://github.com/riadh-mnasri/formation-claude)** — Parcours pratique du ticket Kotlin aux tests, complété par un atelier RAG Java et un exemple MCP sur des données fictives.
+- **[RiaTodo](https://riatodo.vercel.app)** — Liste de tâches installable sur mobile, avec trois niveaux de priorité et accès hors ligne.
 - **[Claude Cert Studio](https://certclaude.vercel.app)** — Préparation aux parcours Developer et Architect de Claude avec des ateliers et des examens blancs chronométrés.
 - **[Stock Market Starter](https://stock-market-starter.vercel.app)** — Parcours d’initiation à la Bourse avec exercices sur les ETF, simulation d’ordres et cas pratique guidé.
 - **[English on Air](https://englishonair.vercel.app)** — Dialogues audio du niveau A2 au B2, avec transcriptions synchronisées, traduction française et quiz corrigés.
