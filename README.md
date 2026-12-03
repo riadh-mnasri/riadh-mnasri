@@ -224,22 +224,7 @@ Pas juste des badges : voici comment l'IA générative s'intègre concrètement 
 | <img src="./assets/screenshots/rianews.jpg" alt="Accueil de RiaNews sur mobile" width="140"> | **[RiaNews](https://rianews.vercel.app)** — Application d’actualité installable sur mobile, avec des synthèses par thème et une mise en page récente pensée pour faciliter la lecture. |
 | <img src="./assets/screenshots/terraform-change-review.jpg" alt="Rapport de revue Terraform sur un plan d’exemple" width="260"> | **[Terraform Change Review v0.1.0](https://github.com/riadh-mnasri/terraform-change-review/releases/tag/v0.1.0)** — Revue de plans Terraform en Kotlin/JVM. Les mêmes règles déterministes alimentent la CLI pour la CI et le serveur MCP en lecture seule pour Claude Code. |
 
-### ♟️ [RiaChess](https://riachess.com) ![Active](https://img.shields.io/badge/🔥-Active-brightgreen?style=flat-square)
-> Académie d'échecs 100% en ligne : leçons interactives, puzzle du jour, parties et tournois entre membres, coaching en direct par abonnement premium
-
-<img src="./assets/screenshots/riachess.jpg" alt="Aperçu de RiaChess" width="600">
-
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://riachess.com)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://riachess.com)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://riachess.com)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)](https://riachess.com)
-
-- 40+ leçons et articles gratuits organisés par niveau et thème, chacun avec quiz, puzzle du jour à série quotidienne et entraînement tactique illimité
-- Espace membre : progression, XP, badges, parties en ligne entre membres, tournois récupérés en direct via l'API Lichess
-- Newsletter hebdomadaire automatisée (cron Vercel, Resend) avec image d'échiquier générée à la volée
-- Produit en production, code source privé
-
----
+[RiaInvestor](https://github.com/riadh-mnasri/investment-advisor) propose un tableau de suivi des marchés et des simulateurs de taille de position et de versements réguliers.
 
 ### 🩻 [Hexray](https://github.com/riadh-mnasri/hexray) ![Active](https://img.shields.io/badge/🔥-Active-brightgreen?style=flat-square)
 > CLI d'audit d'architecture pour projets TypeScript/Kotlin · rapport HTML avec résumé exécutif généré par Claude
@@ -262,7 +247,6 @@ Pas juste des badges : voici comment l'IA générative s'intègre concrètement 
 ### 🛫 [Tarmac](https://github.com/riadh-mnasri/tarmac) ![Active](https://img.shields.io/badge/🔥-Active-brightgreen?style=flat-square)
 > Atelier visuel pour créer, valider, lancer et suivre des skills et agents Claude Code
 
-<img src="./assets/screenshots/tarmac.jpg" alt="Aperçu du catalogue Tarmac" width="600">
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://github.com/riadh-mnasri/tarmac)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/riadh-mnasri/tarmac)
@@ -297,13 +281,9 @@ Pas juste des badges : voici comment l'IA générative s'intègre concrètement 
 | <img src="./assets/screenshots/missionmatch.jpg" alt="Dashboard MissionMatch" width="200"> | 🧩 [MissionMatch](https://github.com/riadh-mnasri/missionmatch) | Démonstrateur DDD, Hexagonal, TDD/BDD et Event-driven pour le matching freelance/missions | Kotlin · Spring Boot · Angular · Kafka · Terraform |
 | <img src="./assets/screenshots/taskly.jpg" alt="Tableau Kanban Taskly" width="200"> | 📋 [Taskly](https://taskly-frontend-brown.vercel.app) | App de gestion de tâches gamifiée pour collégiens ([démo](https://taskly-frontend-brown.vercel.app)) · ⚠️ démo en ligne actuellement en page blanche, capture prise en local | Kotlin · Spring Boot · Angular · PostgreSQL |
 | <img src="./assets/screenshots/claude-expert.jpg" width="200"> | 🎓 [Claude Expert](https://claude-expert.vercel.app) | Formation interactive Claude Code · 12 modules, 144 questions de quiz | Next.js · TypeScript · Tailwind |
-| <img src="./assets/screenshots/chesscoach-ai.jpg" width="200"> | ♟️ [ChessCoach.ai](https://chesscoach-ai-drab.vercel.app) | Coach d'échecs IA · analyse Stockfish et coaching personnalisé par Claude | Spring Boot · Angular · Claude · Stockfish |
-| <img src="./assets/screenshots/ruche.jpg" alt="Semaine type dans Ruche" width="200"> | 🐝 [Ruche](https://ruche-zeta.vercel.app) | Emploi du temps hebdomadaire des tâches familiales et suivi de la répartition de charge ([démo](https://ruche-zeta.vercel.app)) | Next.js · TypeScript · Tailwind |
 | <img src="./assets/screenshots/aceready.jpg" width="200"> | 🎯 [AceReady](https://aceready.vercel.app) | Entraînement aux entretiens techniques Java/Cloud/Data/IA, correction avec pièges classiques ([démo](https://aceready.vercel.app)) | Next.js · TypeScript · Tailwind |
 | <img src="./assets/screenshots/portfolio.jpg" alt="Accueil du portfolio" width="200"> | 🌐 [my-portfolio](https://github.com/riadh-mnasri/riadh-mnasri-portfolio) | Code source de mon portfolio personnel ([riadh-mnasri.pro](https://www.riadh-mnasri.pro)) | Next.js 16 · Framer Motion |
 | <img src="./assets/screenshots/wehightech.jpg" width="200"> | 🏢 [WeHighTech](https://wehightech.org) | Site vitrine d'une société de services technologiques (IA, dev logiciel, transformation digitale, data & cybersécurité) | Next.js 16 · React 19 · Tailwind CSS 4 |
-| <img src="./assets/screenshots/tech-pulse.jpg" alt="Fil d'actualité tech-pulse" width="200"> | 📰 [tech-pulse](https://tech-pulse-weld.vercel.app) | Veille technologique agrégée (Hacker News, Reddit, GitHub Trending, RSS) avec résumé quotidien par IA ([démo](https://tech-pulse-weld.vercel.app)) | Next.js · TypeScript · Claude API |
-| <img src="./assets/screenshots/talk-reps.jpg" alt="Banque de scripts talk-reps" width="200"> | 🎙️ [talk-reps](https://talk-reps.vercel.app) | Banque de scripts courts pour s'entraîner à parler devant caméra/micro, enregistrement 100% local ([démo](https://talk-reps.vercel.app)) | Next.js · TypeScript · MediaRecorder |
 | <img src="./assets/screenshots/ecoledirecte-mcp.jpg" alt="Dépôt public EcoleDirecte MCP" width="200"> | 🏫 [ecoledirecte-mcp](https://github.com/riadh-mnasri/ecoledirecte-mcp) | Serveur MCP pour interroger un compte EcoleDirecte (notes, devoirs, absences, messages) depuis Claude, en local, sans partager ses identifiants | TypeScript · MCP |
 | <img src="./assets/screenshots/ffe-mcp.jpg" alt="Documentation du serveur FFE MCP" width="200"> | ♞ [ffe-mcp](https://github.com/riadh-mnasri/ffe-mcp) | Serveur MCP pour interroger les données publiques de la Fédération Française des Échecs (joueurs, tournois, classements) depuis Claude | TypeScript · MCP |
 | <img src="./assets/screenshots/skillcert-ai.jpg" alt="Accueil SkillCert AI" width="200"> | 🏅 [SkillCert AI](https://skillcert-ai-eight.vercel.app) | Préparation aux certifications IA (Anthropic, OpenAI, AWS, GCP, Azure) : cours, fiches, QCM et examens blancs, FR/EN ([démo](https://skillcert-ai-eight.vercel.app)) | Next.js · TypeScript · Tailwind |
