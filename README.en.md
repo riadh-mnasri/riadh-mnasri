@@ -213,6 +213,9 @@ Not just badges: here's how generative AI actually fits into my day-to-day work.
 
 ### Recent updates
 
+- **[Agent Studio](https://github.com/riadh-mnasri/agent-studio)** — A local web console for running and tracking Codex and Claude Code sessions, with task history and project context saving.
+- **[Hands-on Claude Code Training](https://github.com/riadh-mnasri/formation-claude)** — A hands-on course from a Kotlin ticket to tests, with a Java RAG lab and an MCP example using fictitious data.
+- **[RiaTodo](https://riatodo.vercel.app)** — An installable mobile to-do list with three priority levels and offline access.
 - **[Claude Cert Studio](https://certclaude.vercel.app)** — Preparation for Claude Developer and Architect tracks with hands-on labs and timed mock exams.
 - **[Stock Market Starter](https://stock-market-starter.vercel.app)** — A French-language introduction to investing with ETF exercises, simulated orders and a guided case study.
 - **[English on Air](https://englishonair.vercel.app)** — A2 to B2 audio dialogues with synchronized transcripts, French translations and quizzes with answers.
