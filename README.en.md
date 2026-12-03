@@ -213,14 +213,16 @@ Not just badges: here's how generative AI actually fits into my day-to-day work.
 
 ### Recent updates
 
-- **[Agent Studio](https://github.com/riadh-mnasri/agent-studio)** — A local web console for running and tracking Codex and Claude Code sessions, with task history and project context saving.
-- **[Hands-on Claude Code Training](https://github.com/riadh-mnasri/formation-claude)** — A hands-on course from a Kotlin ticket to tests, with a Java RAG lab and an MCP example using fictitious data.
-- **[RiaTodo](https://riatodo.vercel.app)** — An installable mobile to-do list with three priority levels and offline access.
-- **[Claude Cert Studio](https://certclaude.vercel.app)** — Preparation for Claude Developer and Architect tracks with hands-on labs and timed mock exams.
-- **[Stock Market Starter](https://stock-market-starter.vercel.app)** — A French-language introduction to investing with ETF exercises, simulated orders and a guided case study.
-- **[English on Air](https://englishonair.vercel.app)** — A2 to B2 audio dialogues with synchronized transcripts, French translations and quizzes with answers.
-- **[RiaNews](https://rianews.vercel.app)** — An installable mobile news app with topic-based summaries and a redesigned layout for easier reading.
-- **[Terraform Change Review v0.1.0](https://github.com/riadh-mnasri/terraform-change-review/releases/tag/v0.1.0)** — Terraform plan review in Kotlin/JVM. The same deterministic rules power the CI command-line tool and the read-only MCP server for Claude Code.
+| Preview | Project |
+|---|---|
+| <img src="./assets/screenshots/agent-studio.jpg" alt="Session tracking in Agent Studio" width="260"> | **[Agent Studio](https://github.com/riadh-mnasri/agent-studio)** — A local web console for running and tracking Codex and Claude Code sessions, with task history and project context saving. |
+| <img src="./assets/screenshots/formation-claude.jpg" alt="Kotlin exercise in the Claude Code training guide" width="260"> | **[Hands-on Claude Code Training](https://github.com/riadh-mnasri/formation-claude)** — A hands-on course from a Kotlin ticket to tests, with a Java RAG lab and an MCP example using fictitious data. |
+| <img src="./assets/screenshots/en/riatodo.jpg" alt="RiaTodo task list on mobile" width="140"> | **[RiaTodo](https://riatodo.vercel.app)** — An installable mobile to-do list with three priority levels and offline access. |
+| <img src="./assets/screenshots/claude-cert-studio.jpg" alt="Claude Cert Studio home page" width="260"> | **[Claude Cert Studio](https://certclaude.vercel.app)** — Preparation for Claude Developer and Architect tracks with hands-on labs and timed mock exams. |
+| <img src="./assets/screenshots/stock-market-starter.jpg" alt="Stock Market Starter home page" width="260"> | **[Stock Market Starter](https://stock-market-starter.vercel.app)** — A French-language introduction to investing with ETF exercises, simulated orders and a guided case study. |
+| <img src="./assets/screenshots/english-on-air.jpg" alt="English on Air audio catalog" width="260"> | **[English on Air](https://englishonair.vercel.app)** — A2 to B2 audio dialogues with synchronized transcripts, French translations and quizzes with answers. |
+| <img src="./assets/screenshots/rianews.jpg" alt="RiaNews home screen on mobile" width="140"> | **[RiaNews](https://rianews.vercel.app)** — An installable mobile news app with topic-based summaries and a redesigned layout for easier reading. |
+| <img src="./assets/screenshots/terraform-change-review.jpg" alt="Terraform review report from a sample plan" width="260"> | **[Terraform Change Review v0.1.0](https://github.com/riadh-mnasri/terraform-change-review/releases/tag/v0.1.0)** — Terraform plan review in Kotlin/JVM. The same deterministic rules power the CI command-line tool and the read-only MCP server for Claude Code. |
 
 ### ♟️ [RiaChess](https://riachess.com) ![Active](https://img.shields.io/badge/🔥-Active-brightgreen?style=flat-square)
 > 100% online chess academy: interactive lessons, daily puzzle, games and tournaments between members, live coaching via premium subscription
@@ -302,11 +304,11 @@ Not just badges: here's how generative AI actually fits into my day-to-day work.
 | <img src="./assets/screenshots/en/wehightech.jpg" alt="WeHighTech home" width="200"> | 🏢 [WeHighTech](https://wehightech.org) | Showcase site for a tech services company (AI, software dev, digital transformation, data & cybersecurity) | Next.js 16 · React 19 · Tailwind CSS 4 |
 | <img src="./assets/screenshots/en/tech-pulse.jpg" alt="tech-pulse news feed" width="200"> | 📰 [tech-pulse](https://tech-pulse-weld.vercel.app) | Aggregated tech watch (Hacker News, Reddit, GitHub Trending, RSS) with a daily AI-generated digest ([demo](https://tech-pulse-weld.vercel.app)) | Next.js · TypeScript · Claude API |
 | <img src="./assets/screenshots/en/talk-reps.jpg" alt="talk-reps script bank" width="200"> | 🎙️ [talk-reps](https://talk-reps.vercel.app) | Bank of short scripts to practice speaking in front of a camera or mic, fully local browser recording ([demo](https://talk-reps.vercel.app)) | Next.js · TypeScript · MediaRecorder |
-| | 🏫 [ecoledirecte-mcp](https://github.com/riadh-mnasri/ecoledirecte-mcp) | MCP server to query an EcoleDirecte account (grades, homework, absences, messages) from Claude, locally, credentials never shared | TypeScript · MCP |
-| | ♞ [ffe-mcp](https://github.com/riadh-mnasri/ffe-mcp) | MCP server to query French Chess Federation public data (players, tournaments, standings) from Claude | TypeScript · MCP |
+| <img src="./assets/screenshots/ecoledirecte-mcp.jpg" alt="Public EcoleDirecte MCP repository" width="200"> | 🏫 [ecoledirecte-mcp](https://github.com/riadh-mnasri/ecoledirecte-mcp) | MCP server to query an EcoleDirecte account (grades, homework, absences, messages) from Claude, locally, credentials never shared | TypeScript · MCP |
+| <img src="./assets/screenshots/ffe-mcp.jpg" alt="FFE MCP server documentation" width="200"> | ♞ [ffe-mcp](https://github.com/riadh-mnasri/ffe-mcp) | MCP server to query French Chess Federation public data (players, tournaments, standings) from Claude | TypeScript · MCP |
 | <img src="./assets/screenshots/en/skillcert-ai.jpg" alt="SkillCert AI home" width="200"> | 🏅 [SkillCert AI](https://skillcert-ai-eight.vercel.app) | AI certification prep (Anthropic, OpenAI, AWS, GCP, Azure): courses, cheat sheets, quizzes and mock exams, FR/EN ([demo](https://skillcert-ai-eight.vercel.app)) | Next.js · TypeScript · Tailwind |
 | <img src="./assets/screenshots/en/code-wrapped.jpg" alt="code-wrapped card" width="200"> | 🎁 [code-wrapped](https://code-wrapped-rm.vercel.app) | My year in code, Spotify Wrapped style: scans local git repos and renders 10 shareable cards with PNG export ([demo](https://code-wrapped-rm.vercel.app)) | Next.js · TypeScript · Tailwind |
-| | 🦀 [RustPrimer](https://rust-primer.vercel.app) | Bilingual course to learn Rust by building [riskforge](https://github.com/riadh-mnasri/riskforge), an exercise repository for building a Monte Carlo counterparty risk engine ([demo](https://rust-primer.vercel.app)) | Rust · Next.js · TypeScript |
+| <img src="./assets/screenshots/rust-primer.jpg" alt="RustPrimer course home page" width="200"> | 🦀 [RustPrimer](https://rust-primer.vercel.app) | Bilingual course to learn Rust by building [riskforge](https://github.com/riadh-mnasri/riskforge), an exercise repository for building a Monte Carlo counterparty risk engine ([demo](https://rust-primer.vercel.app)) | Rust · Next.js · TypeScript |
 
 ---
 
