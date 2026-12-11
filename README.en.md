@@ -386,5 +386,5 @@ Available for **Tech Lead Java / Architect** missions, remote / hybrid.
 <div align="center">
   <i>Built with ❤️ by Riadh MNASRI</i>
   <br>
-  <sub><!-- LAST-CHECK:START -->Last automated check: 10 Dec 2026<!-- LAST-CHECK:END --></sub>
+  <sub><!-- LAST-CHECK:START -->Last automated check: 11 Dec 2026<!-- LAST-CHECK:END --></sub>
 </div>
