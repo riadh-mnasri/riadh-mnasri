@@ -86,6 +86,7 @@ Pas juste des badges : voici comment l'IA générative s'intègre concrètement 
 ![Kotlin](https://img.shields.io/badge/Kotlin-1.9-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-JWT-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-OIDC%20%7C%20OAuth2-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-8.7-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-3.9-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
@@ -215,6 +216,7 @@ Pas juste des badges : voici comment l'IA générative s'intègre concrètement 
 
 | Aperçu | Projet |
 |---|---|
+| <img src="./assets/screenshots/keycloak-lab.jpg" alt="Première leçon de Keycloak Lab" width="260"> | **[Keycloak Lab](https://keycloak-lab.vercel.app)** : formation bilingue à Keycloak pour les développeurs, en neuf leçons autour d’une boutique en ligne (SSO, realm, clients, PKCE, jetons, rôles, comptes de service), avec quiz, simulateur de configuration et comparatif OAuth 2.0, OpenID Connect et SAML. Le site est installable sur mobile et fonctionne hors ligne. |
 | <img src="./assets/screenshots/codex-academy.jpg" alt="Accueil de Codex Academy" width="260"> | **[Codex Academy](https://codex-academy-umber.vercel.app)** — Formation bilingue sur Codex, de la CLI et de la configuration aux workflows MCP et cloud, avec quiz et projets guidés. Le site est installable sur mobile. |
 | <img src="./assets/screenshots/copilot-academy.jpg" alt="Accueil de Copilot Academy" width="260"> | **[Copilot Academy](https://copilot-academy-gamma.vercel.app)** — Formation bilingue sur GitHub Copilot dans l’IDE, la CLI et le cloud, avec exercices, projets guidés et examen blanc. Le site est installable sur mobile. |
 | <img src="./assets/screenshots/claude-agentic-handbook.jpg" alt="Accueil de Claude Agentic Handbook" width="260"> | **[Claude Agentic Handbook](https://claude-agentic-handbook.vercel.app)** — Le guide sur les agents Claude se consulte désormais en français et en anglais sur un site installable sur mobile. |

@@ -86,6 +86,7 @@ Not just badges: here's how generative AI actually fits into my day-to-day work.
 ![Kotlin](https://img.shields.io/badge/Kotlin-1.9-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-JWT-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![Keycloak](https://img.shields.io/badge/Keycloak-OIDC%20%7C%20OAuth2-4D4D4D?style=flat-square&logo=keycloak&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-8.7-02303A?style=flat-square&logo=gradle&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-3.9-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
 
@@ -215,6 +216,7 @@ Not just badges: here's how generative AI actually fits into my day-to-day work.
 
 | Preview | Project |
 |---|---|
+| <img src="./assets/screenshots/keycloak-lab.jpg" alt="First Keycloak Lab lesson" width="260"> | **[Keycloak Lab](https://keycloak-lab.vercel.app)**: bilingual Keycloak training for developers, nine lessons built around an online shop (SSO, realm, clients, PKCE, tokens, roles, service accounts), with quizzes, a configuration simulator and an OAuth 2.0, OpenID Connect and SAML comparison. Installable on mobile and usable offline. |
 | <img src="./assets/screenshots/codex-academy.jpg" alt="Codex Academy home page" width="260"> | **[Codex Academy](https://codex-academy-umber.vercel.app)** — Bilingual Codex training covering the CLI, configuration, MCP and cloud workflows, with quizzes and guided projects. Installable on mobile. |
 | <img src="./assets/screenshots/copilot-academy.jpg" alt="Copilot Academy home page" width="260"> | **[Copilot Academy](https://copilot-academy-gamma.vercel.app)** — Bilingual GitHub Copilot training for the IDE, CLI and cloud, with exercises, guided projects and a mock exam. Installable on mobile. |
 | <img src="./assets/screenshots/claude-agentic-handbook.jpg" alt="Claude Agentic Handbook home page" width="260"> | **[Claude Agentic Handbook](https://claude-agentic-handbook.vercel.app)** — The Claude agent guide now has a bilingual reading site that can be installed on mobile. |
