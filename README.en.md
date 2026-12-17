@@ -110,7 +110,7 @@ Not just badges: here's how generative AI actually fits into my day-to-day work.
 
 ### Exploring
 [![Rust](https://img.shields.io/badge/Rust-Learning-CE422B?style=flat-square&logo=rust&logoColor=white)](https://github.com/riadh-mnasri/learning-rust)
-![Go](https://img.shields.io/badge/Go-Learning-00ADD8?style=flat-square&logo=go&logoColor=white)
+[![Go](https://img.shields.io/badge/Go-Learning-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/riadh-mnasri/go-primer)
 
 ### Cloud & DevOps
 ![AWS](https://img.shields.io/badge/AWS-EC2%20%7C%20S3%20%7C%20RDS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
@@ -294,6 +294,10 @@ Not just badges: here's how generative AI actually fits into my day-to-day work.
 | <img src="./assets/screenshots/en/skillcert-ai.jpg" alt="SkillCert AI home" width="200"> | 🏅 [SkillCert AI](https://skillcert-ai-eight.vercel.app) | AI certification prep (Anthropic, OpenAI, AWS, GCP, Azure): courses, cheat sheets, quizzes and mock exams, FR/EN ([demo](https://skillcert-ai-eight.vercel.app)) | Next.js · TypeScript · Tailwind |
 | <img src="./assets/screenshots/en/code-wrapped.jpg" alt="code-wrapped card" width="200"> | 🎁 [code-wrapped](https://code-wrapped-rm.vercel.app) | My year in code, Spotify Wrapped style: scans local git repos and renders 10 shareable cards with PNG export ([demo](https://code-wrapped-rm.vercel.app)) | Next.js · TypeScript · Tailwind |
 | <img src="./assets/screenshots/rust-primer.jpg" alt="RustPrimer course home page" width="200"> | 🦀 [RustPrimer](https://rust-primer.vercel.app) | Bilingual course to learn Rust by building [riskforge](https://github.com/riadh-mnasri/riskforge), an exercise repository for building a Monte Carlo counterparty risk engine ([demo](https://rust-primer.vercel.app)) | Rust · Next.js · TypeScript |
+| <img src="./assets/screenshots/bonk-arena.jpg" alt="Bonk Arena home screen" width="200"> | 🥊 [Bonk Arena](https://bonk-arena-fawn.vercel.app) | Cartoon 2D fighting game for kids: four original fighters, special moves, 1P vs CPU or 2P local, gamepad and touch support, FR/EN ([demo](https://bonk-arena-fawn.vercel.app)) | Next.js 16 · Canvas · TypeScript |
+| <img src="./assets/screenshots/en/chatterway.jpg" alt="Language picker in Chatterway" width="200"> | 🧳 [Chatterway](https://chatterway.vercel.app/en) | Travel phrasebook: essential phrases in English, Spanish, German, Italian, Chinese and Japanese, grouped by situation, with favorites ([demo](https://chatterway.vercel.app/en)) | Next.js 16 · TypeScript · Tailwind CSS 4 |
+| <img src="./assets/screenshots/bourse-invest.jpg" alt="BourseInvest home page" width="200"> | 📈 [BourseInvest](https://bourse-invest.vercel.app) | Bilingual guide to stock market basics, French tax wrappers (PEA, CTO, life insurance) and building a sound investor routine ([demo](https://bourse-invest.vercel.app)) | Next.js 16 · TypeScript · Tailwind CSS 4 |
+| <img src="./assets/screenshots/en/go-primer.jpg" alt="GoPrimer course home page" width="200"> | 🐹 [GoPrimer](https://go-primer.vercel.app/en) | Bilingual path to learn Go from scratch: progressive modules, hands-on exercises and progress tracking ([demo](https://go-primer.vercel.app/en)) | Go · Next.js · TypeScript |
 
 ---
 
