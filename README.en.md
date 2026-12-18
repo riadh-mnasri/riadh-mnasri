@@ -24,9 +24,9 @@
 <a id="about-me"></a>
 ## 👋 About Me
 
-**Senior Tech Lead & Architect Java**, 20+ years of experience designing and delivering critical distributed systems: market finance (Banking), energy, e-commerce, insurance, from large groups to startups.
+**Senior Tech Lead & Architect Java**, 20+ years of experience designing and delivering critical distributed systems: market finance, energy, e-commerce, insurance, from large groups to startups.
 
-Tech Lead for teams of 10+ developers (Banking, BforBank) on critical real-time systems handling several million transactions. Legacy architecture modernization, reduced technical debt and incidents, faster delivery.
+I help teams modernize real-time systems, reduce technical debt and improve delivery reliability.
 
 Backend Java/Kotlin/Spring Boot in microservices architecture (DDD, event-driven, hexagonal), cloud AWS/GCP/Terraform/Docker. Since 2024 I've been integrating generative AI (Claude, MCP, autonomous agents) into my development practice.
 
@@ -41,8 +41,8 @@ Freelance missions delivered through [WeHighTech](https://wehightech.org) (compa
 
 | Period | Company | Role |
 |---|---|---|
-| Aug 2026 – present | Insurance | Senior Tech Lead & Architect |
-| Jan 2024 – Aug 2026 | Société Générale CIB (Banking) | Technical Leader Java Spark Azure AI |
+| 2026 – present | Insurance | Senior Tech Lead & Architect |
+| 2024 – 2026 | Banking | Tech Lead |
 | Mar 2022 – Feb 2024 | GRTgaz | Technical Leader Fullstack Java Angular AWS Terraform |
 | Jan 2021 – Mar 2022 | Groupe Casino | Lead Backend Developer Java Kotlin GCP |
 | Jun 2020 – Jan 2021 | Ministère de la Justice | Technical Leader Full Stack |
@@ -50,13 +50,9 @@ Freelance missions delivered through [WeHighTech](https://wehightech.org) (compa
 | Jan 2017 – Jan 2020 | Enedis | Senior Software Developer |
 | Dec 2012 – Dec 2016 | BforBank | Java JEE Architect / Lead Developer (full-time) |
 
-### Insurance · Senior Tech Lead & Architect
+### Software architecture in insurance
 
-- Full-stack architecture for the credit insurance risk platform, built with Kotlin on Google Cloud Platform (GCP).
-- Translating business rules and designing default risk models with business and engineering teams.
-- Integrating Claude APIs to support risk assessment and automate steps in the decision workflow.
-
-<sub>[LinkedIn profile](https://fr.linkedin.com/in/riadhmnasri/en) · [Engagement details](https://riadh-mnasri.pro/en)</sub>
+I work with domain experts and engineers to clarify business rules and design the services that implement them.
 
 <sub>Full history and mission details → [portfolio](https://www.riadh-mnasri.pro)</sub>
 
@@ -67,7 +63,7 @@ Freelance missions delivered through [WeHighTech](https://wehightech.org) (compa
 
 Not just badges: here's how generative AI actually fits into my day-to-day work.
 
-- **On mission**: Claude/Copilot integrated into the dev cycle (Banking: N/A velocity), and at Insurance building credit risk models assisted by the Claude APIs
+- **Client work** — Coaching teams on AI-assisted code review and testing.
 - **[Tarmac](https://github.com/riadh-mnasri/tarmac)**: a workshop I built to edit, validate and launch my own Claude Code skills/agents, with live run streaming and history
 - **[Hexray](https://github.com/riadh-mnasri/hexray)**: architecture audit CLI where Claude synthesizes raw findings into an executive summary a client can actually read
 - **[terraform-change-review](https://github.com/riadh-mnasri/terraform-change-review)**: Terraform plan review in Kotlin with the official MCP Java SDK. Deterministic rules produce the findings, Claude explains them through read-only MCP tools, and the same rules run without an LLM in CI

@@ -24,9 +24,9 @@
 <a id="about-me"></a>
 ## 👋 About Me
 
-**Senior Tech Lead & Architect Java**, 20+ ans d'expérience dans la conception et le delivery de systèmes distribués critiques : finance de marché (Banking), énergie, e-commerce, assurance, des grands groupes aux startups.
+**Senior Tech Lead & Architect Java**, 20+ ans d'expérience dans la conception et le delivery de systèmes distribués critiques : finance de marché, énergie, e-commerce, assurance, des grands groupes aux startups.
 
-Tech Lead d'équipes de 10+ développeurs (Banking, BforBank) sur des systèmes critiques temps réel traitant plusieurs millions de transactions. Modernisation d'architectures legacy, réduction de la dette technique et des incidents, delivery accéléré.
+J’accompagne les équipes dans la modernisation de systèmes temps réel, la réduction de la dette technique et la fiabilisation des livraisons.
 
 Backend Java/Kotlin/Spring Boot en architecture microservices (DDD, event-driven, hexagonale), cloud AWS/GCP/Terraform/Docker. Depuis 2024 j'intègre l'IA générative (Claude, MCP, agents autonomes) dans mes pratiques de développement.
 
@@ -41,8 +41,8 @@ Missions freelance délivrées via [WeHighTech](https://wehightech.org) (sociét
 
 | Période | Entreprise | Rôle |
 |---|---|---|
-| Août 2026 – présent | Insurance | Senior Tech Lead & Architect |
-| Jan 2024 – Août 2026 | Société Générale CIB (Banking) | Technical Leader Java Spark Azure AI |
+| 2026 – présent | Assurance | Senior Tech Lead & Architect |
+| 2024 – 2026 | Banque | Tech Lead |
 | Mar 2022 – Fév 2024 | GRTgaz | Technical Leader Fullstack Java Angular AWS Terraform |
 | Jan 2021 – Mar 2022 | Groupe Casino | Lead Backend Developer Java Kotlin GCP |
 | Jun 2020 – Jan 2021 | Ministère de la Justice | Technical Leader Full Stack |
@@ -50,13 +50,9 @@ Missions freelance délivrées via [WeHighTech](https://wehightech.org) (sociét
 | Jan 2017 – Jan 2020 | Enedis | Senior Software Developer |
 | Déc 2012 – Déc 2016 | BforBank | Java JEE Architect / Lead Developer (CDI) |
 
-### Insurance · Senior Tech Lead & Architect
+### Architecture logicielle dans l’assurance
 
-- Architecture full-stack de la plateforme de gestion du risque en assurance-crédit, développée en Kotlin sur Google Cloud Platform (GCP).
-- Traduction des règles métier et conception de modèles de calcul du risque de défaut avec les équipes métier et techniques.
-- Intégration des API Claude pour assister l’évaluation du risque et automatiser des étapes du processus de décision.
-
-<sub>[Profil LinkedIn](https://fr.linkedin.com/in/riadhmnasri) · [Détails de la mission](https://riadh-mnasri.pro/)</sub>
+Je travaille avec les équipes métier et techniques pour clarifier les règles de gestion et concevoir les services qui les appliquent.
 
 <sub>Historique complet et détails de mission → [portfolio](https://www.riadh-mnasri.pro)</sub>
 
@@ -67,7 +63,7 @@ Missions freelance délivrées via [WeHighTech](https://wehightech.org) (sociét
 
 Pas juste des badges : voici comment l'IA générative s'intègre concrètement à mon quotidien de dev.
 
-- **En mission** : intégration de Claude/Copilot dans le cycle de dev (Banking : N/A de vélocité), et chez Insurance construction de modèles de risque de crédit assistés par les APIs Claude
+- **En mission** — Accompagnement des équipes sur la revue de code et les tests assistés par IA.
 - **[Tarmac](https://github.com/riadh-mnasri/tarmac)** : atelier que j'ai construit pour éditer, valider et lancer mes propres skills/agents Claude Code, avec streaming des résultats et historique des runs
 - **[Hexray](https://github.com/riadh-mnasri/hexray)** : CLI d'audit d'architecture où Claude synthétise les findings bruts en résumé exécutif lisible par un client
 - **[terraform-change-review](https://github.com/riadh-mnasri/terraform-change-review)** : revue de plans Terraform en Kotlin avec le SDK MCP Java officiel. Des règles déterministes produisent les findings, Claude les explique via des outils MCP en lecture seule, et les mêmes règles tournent sans LLM en CI
