@@ -386,5 +386,5 @@ Disponible pour des missions **Tech Lead Java / Architecte** en **remote / hybri
 <div align="center">
   <i>Built with ❤️ by Riadh MNASRI</i>
   <br>
-  <sub><!-- LAST-CHECK:START -->Dernière vérification automatique : 25 Dec 2026<!-- LAST-CHECK:END --></sub>
+  <sub><!-- LAST-CHECK:START -->Dernière vérification automatique : 26 Dec 2026<!-- LAST-CHECK:END --></sub>
 </div>
