@@ -303,11 +303,11 @@ Not just badges: here's how generative AI actually fits into my day-to-day work.
 <sub>Manually updated via [GitHub Action](.github/workflows/linkedin-posts.yml) (no public LinkedIn RSS feed) · posts are in French</sub>
 
 <!-- LINKEDIN-POSTS:START -->
+- [Maîtriser l’autonomie des agents IA : permissions, garde-fous et supervision humaine](https://www.linkedin.com/feed/update/urn:li:activity:7543780494140760065/) · 29 Dec 2026
+- [Échecs et ingénierie logicielle : une même culture de la réflexion stratégique](https://www.linkedin.com/feed/update/urn:li:activity:7542905344231026688/) · 27 Dec 2026
 - [Guide pratique pour créer et mettre en production des agents Claude](https://fr.linkedin.com/posts/riadhmnasri_claude-agent-llm-activity-7521693885966876672-zjxT) · 29 Oct 2026
 - [Spec-Driven Development : clarifier le besoin avec Claude avant de générer la moindre ligne de code](https://www.linkedin.com/feed/update/urn:li:activity:7510411774932742145/) · 28 Sep 2026
 - [J'ai construit deux serveurs MCP pour mon usage personnel : EcoleDirecte et tournois FFE](https://www.linkedin.com/feed/update/urn:li:activity:7504272630229708801/) · 11 Sep 2026
-- [J'ai fini de lire le livre "Agentic Coding with Claude Code" d'Eden Marco](https://www.linkedin.com/posts/riadhmnasri_claude-ai-sdd-activity-7498082902639841282-NUAd) · 26 Aug 2026
-- [Après plus de 20 ans de développement, je ne pensais pas qu'un assistant IA allait encore me faire évoluer dans ma façon de travailler](https://www.linkedin.com/posts/riadhmnasri_apr%C3%A8s-plus-de-20-ans-de-d%C3%A9veloppement-je-activity-7484726238239068160-JU5W) · 19 Jul 2026
 <!-- LINKEDIN-POSTS:END -->
 
 ---
@@ -387,6 +387,8 @@ Available for **Tech Lead Java / Architect** missions, remote / hybrid.
 
 <div align="center">
   <i>Built with ❤️ by Riadh MNASRI</i>
+  <br>
+  <sub>© 2026 Riadh MNASRI</sub>
   <br>
   <sub><!-- LAST-CHECK:START -->Last automated check: 29 Dec 2026<!-- LAST-CHECK:END --></sub>
 </div>
