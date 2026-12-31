@@ -390,5 +390,5 @@ Available for **Tech Lead Java / Architect** missions, remote / hybrid.
   <br>
   <sub>© 2026 Riadh MNASRI</sub>
   <br>
-  <sub><!-- LAST-CHECK:START -->Last automated check: 30 Dec 2026<!-- LAST-CHECK:END --></sub>
+  <sub><!-- LAST-CHECK:START -->Last automated check: 31 Dec 2026<!-- LAST-CHECK:END --></sub>
 </div>
